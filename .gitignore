@@ -1,0 +1,16 @@
+.private/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+env/
+*.duckdb
+*.duckdb-wal
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+dashboard/screenshots/*
+!dashboard/screenshots/.gitkeep
